@@ -114,6 +114,48 @@ The October 30 briefing table has all 200 rows and matches the instructor exampl
 
 Both tracks trailed the +5.64% benchmark in October, with low volatility returning +5.35% net and the frozen analyst returning +0.41% net. Track 1 benefited from BKH (+17.02%), NWE (+16.72%), and SR (+15.65%), and its 10% turnover limited trading costs to 0.02 percentage points. Track 2 gains in QLYS (+19.72%), SAIC (+19.39%), and MUR (+18.72%) were partly offset by losses in MGNI (−14.92%), NEU (−12.69%), and BRKR (−11.86%), with 55% turnover costing 0.11 percentage points. The two tracks shared no October holdings, and both finished slightly ahead of the benchmark over September and October combined.
 
-## CHECKPOINT 3 — due December 6, 2026
+## CHECKPOINT 3 — November scored and live window completed (due December 6, 2026)
 
-Await November extension. Score standing November holdings and benchmark, complete attribution; no new December holdings are required.
+Pre-registration references carried forward from the previous entries — rules `210dc74`, locked strategy code `3a64986`, frozen prompt `94e5b50`, and original Entry 0 `e5e005b`. Checkpoint 1 correction `3f4ae4a` documents the original Entry 0 discrepancy. The supplied archive does not establish one commit containing every pre-registration artifact. The existing disclosures remain part of the record.
+
+### 1. November extension and mechanical rerun
+
+The instructor's `panel_returns_2026-11-30.csv` contains 95 monthly rows and 200 ticker columns, ending November 30, 2026. SHA-256 `19052c08712178adc764f71b3558972e0bae3bb87c300e3ff25f801f3a0c0916` matches the updated Data Dictionary. The November file preserves the headers and every historical CSV row from the October file. The August and September snapshots were also verified against their recorded hashes and the corresponding historical rows.
+
+The archived strategy code was executed unchanged. Using November 2023 through October 2026 returns, excluding November's return row and QRVO under the written universe rule, the mechanical rerun reproduced all 20 November Track 1 names recorded at Checkpoint 2. The holdings below are the standing Checkpoint 2 portfolios. Preparation and verification for this entry were performed December 6, 2026. The Data Dictionary records the November extension posting date as December 1, 2026.
+
+Universe treatment follows the updated Data Dictionary. QRVO's November cell is a zero placeholder and is excluded from the benchmark, which averages 199 active names. NWE and ITGR retain their final partial-month November returns and leave the universe from December. Track 1 held NWE and receives its final return. Neither track held ITGR in November. The original BKH and MSGS column labels are retained for returns following the corporate actions described in the Data Dictionary.
+
+### 2. Standing November portfolios
+
+Track 1 — locked 36-month low-volatility rule, equal weights
+
+ADC, AVA, AWR, BATRK, BKH, BRX, CPK, CTRE, CWT, IDA, INGR, KRG, NJR, NNN, NWE, OGE, OTTR, POR, SBRA, STAG
+
+Track 2 — November reply preserved verbatim from Checkpoint 2
+
+RRC, HAE, PTEN, STGW, SM, QLYS, CROX, SAIC, R, CVI, MUR, FDS, URBN, MTDR, BKH, TTC, AVNT, KEX, CNK, AMG
+
+The November analyst model substitution and November 7 run details are recorded in Checkpoint 2. This entry uses those recorded picks without a further analyst run.
+
+### 3. November performance and full live record
+
+One-way turnover compares November holdings with October holdings. Cost equals 2 × 0.0010 × turnover. Track 1 replaced one name and Track 2 replaced fourteen. Each portfolio is equal-weighted, and the benchmark has zero trading cost. Three-month returns compound September, October and November net returns. Gaps are portfolio return minus benchmark return, expressed in percentage points.
+
+| Measure | Track 1 | Track 2 | Benchmark |
+| --- | --- | --- | --- |
+| Gross return | +1.96711% | -8.28873% | -1.56833% |
+| One-way turnover | 0.05 | 0.70 | 0.00 |
+| Trading cost (pp) | 0.01000 | 0.14000 | 0.00000 |
+| Net return | +1.95711% | -8.42873% | -1.56833% |
+| Gap vs benchmark (pp) | +3.52544 | -6.86040 | +0.00000 |
+| September–November compounded net return | +1.56295% | -8.83121% | -2.03242% |
+| Compounded gap vs benchmark (pp) | +3.59536 | -6.79880 | +0.00000 |
+
+### 4. Attribution
+
+In November, Track 1 returned +1.96% net and exceeded the 199-stock benchmark by 3.53 percentage points, while Track 2 returned −8.43% net and lagged the benchmark by 6.86 percentage points. Track 1 benefited from SBRA (+8.32%), AVA (+7.31%), and ADC (+7.18%), although OTTR (−12.90%) and INGR (−8.30%) reduced its gains. Track 2 lost heavily in CVI (−46.50%), SM (−26.75%), and MUR (−24.47%), with each holding contributing one twentieth of its stock return to the gross portfolio result. November trading costs were 0.01 percentage points for Track 1 and 0.14 percentage points for Track 2, and BKH was the only holding shared by the two portfolios. Across September through November, Track 1 gained 1.56% net, Track 2 lost 8.83% net, and the benchmark lost 2.03%, with only three live months providing limited evidence about persistent skill.
+
+### 5. End of the live window
+
+Checkpoint 3 ends the September–November live evaluation. No December holdings are selected, and no new frozen-prompt run is required. The final report and individual AI Audit Notes are separate final deliverables. Commit this updated log and the unchanged November CSV to the private course repository by December 6. The actual Checkpoint 3 commit hash and submission time are established by GitHub after upload.
